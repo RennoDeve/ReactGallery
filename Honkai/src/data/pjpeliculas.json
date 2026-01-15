@@ -1,0 +1,61 @@
+[
+    {
+      "name": "Caelus",
+      "peliculas": "Expreso Astral",
+      "image": "https://starrail.honeyhunterworld.com/img/character/trailblazer-character_head_icon.webp",
+      "description": "Un joven que embarcó en el Expreso Astral. Decidió viajar con el Expreso Astral para eliminar las amenazas provocadas por el Estelaron."
+    },
+    {
+      "name": "Himeko",
+      "peliculas": "Expreso Astral",
+      "image": "https://starrail.honeyhunterworld.com/img/item/himeko-item_icon_avatar.webp",
+      "description": "La restauradora del Expreso Astral. Decidió viajar con el Expreso Astral para contemplar el vasto cielo estrellado. Es aficionada a preparar café artesanal."
+    },
+    {
+      "name": "Siete de Marzo",
+      "peliculas": "Expreso Astral",
+      "image": "https://starrail.honeyhunterworld.com/img/character/march-7th-character_head_icon.webp",
+      "description": "Muchacha que dormía en el hielo sin fin y que no sabe nada sobre su pasado. Decidió viajar con el Expreso Astral para descubrir la verdad sobre sus orígenes."
+    },{
+      "name": "Firefly",
+      "peliculas": "Stellaron Hunters",
+      "image": "https://starrail.honeyhunterworld.com/img/character/firefly-character_wait_icon.webp",
+      "description": "Un miembro de los Cazadores de Estelaron que usa un equipo de armadura mecanizada conocido como SAM. Su personalidad se caracteriza por su determinación y lealtad inquebrantable. Diseñada y nacida como un arma contra El Enjambre, crece a una velocidad extremadamente rápida, pero su esperanza de vida es muy corta. Se unió a los Cazadores de Estelaron en búsqueda de una oportunidad de sobrevivir y encontrar la forma de desafiar su destino."
+    },
+    {
+      "name": "Kafka",
+      "peliculas": "Stellaron Hunters",
+      "image": "https://starrail.honeyhunterworld.com/img/character/kafka-character_head_icon.webp",
+      "description": "Miembro de los Cazadores de Estelaron. Una amante de la moda muy estilosa y profesional. Utilizó el encantamiento Encantadora de espíritus para que Trazacaminos absorbiera el Estelaron. Le gusta comprar y ordenar sus abrigos."
+    },
+    {
+      "name": "Acheron",
+      "peliculas": "Emanadora de la Nihilidad",
+      "image": "https://starrail.honeyhunterworld.com/img/character/acheron-character_head_icon.webp",
+      "description": "Una vagabunda que se hace llamar Vigilante de la Galaxia de la que nadie sabe su verdadero nombre. Deambula sola por el cosmos, llevando consigo una larga espada. Aunque indiferente y taciturna, su espada es tan súbita y violenta como un relámpago. Sin embargo, siempre lucha con su espada envainada."
+    },
+    {
+      "name": "Clara",
+      "peliculas": "Belobog",
+      "image": "https://starrail.honeyhunterworld.com/img/character/clara-character_head_icon.webp",
+      "description": "Una pequeña niña sin hogar que fue criada por robots del Bajomundo. Es introvertida, gentil y tiene un corazón puro. Desea que todos los habitantes del Bajomundo sean una gran familia."
+    },
+    {
+      "name": "Aventurine",
+      "peliculas": "Corporacion para la paz interastral",
+      "image": "https://starrail.honeyhunterworld.com/img/character/aventurine-character_head_icon.webp",
+      "description": "Alto directivo del Departamento de Inversiones Estratégicas de la Corporación para la Paz Interastral y uno de los Diez Corazones de Piedra, su piedra angular es la aventurina de las estratagemas. Siempre luce una sonrisa que oculta sus verdaderas intenciones y vive según el principio de cuanto mayor sea el riesgo, más grande será la recompensa."
+    },
+    {
+      "name": "Robin",
+      "peliculas": "Familia Ruiz señor",
+      "image": "https://starrail.honeyhunterworld.com/img/character/robin-character_head_icon.webp",
+      "description": "Una cantante aureoliana originaria de Colonipenal que saltó a la fama cósmica. Una joven elegante y modesta. Esta vez, La Familia la invitó para agasajar a todos con sus canciones durante el Festival Carismonía. Puede usar el poder de la Armonía para transmitir su música, manifestando resonancia entre sus fans y todo tipo de formas de vida."
+    },
+    {
+      "name": "Ruan Mei",
+      "peliculas": "Circulo de Genios",
+      "image": "https://starrail.honeyhunterworld.com/img/character/ruan-mei-character_head_icon.webp",
+      "description": "Miembro del Círculo de Genios y experta en las ciencias de la vida. Colaboró con Herta y el resto de genios para desarrollar el Universo Simulado."
+    }
+  ]
